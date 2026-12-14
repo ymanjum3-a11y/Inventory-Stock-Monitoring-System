@@ -1,0 +1,14 @@
+LEARNDEPTH PROJECT 05 - SUBMISSION CHECKLIST
+
+[ ] Run main.py successfully in VS Code.
+[ ] Verify at least 25 products are present.
+[ ] Test stock receipt.
+[ ] Test valid stock issue.
+[ ] Test rejected issue exceeding available stock.
+[ ] Test invalid quantity, duplicate SKU, and unknown SKU.
+[ ] Verify low-stock and out-of-stock alerts.
+[ ] Verify valuation and replenishment report.
+[ ] Export and inspect all CSV reports.
+[ ] Add screenshots of application execution to your GitHub README if desired.
+[ ] Push the complete project folder to GitHub.
+[ ] Publish a LinkedIn post with project title, explanation, features, Python concepts, GitHub link, and mention LEARNDEPTH ACADEMY LLP.

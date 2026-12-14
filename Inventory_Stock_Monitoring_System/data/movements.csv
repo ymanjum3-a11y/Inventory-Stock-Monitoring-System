@@ -1,0 +1,4 @@
+reference,date,sku,movement_type,quantity,note
+DEMO-001,2026-12-01,SKU001,RECEIVED,10,Sample receipt
+DEMO-002,2026-12-02,SKU003,ISSUED,3,Sample issue
+DEMO-003,2026-12-03,SKU004,ISSUED,2,Sample issue example; opening stock is zero

@@ -1,0 +1,26 @@
+sku,name,category,unit_cost,quantity,reorder_level
+SKU001,Wireless Mouse,Electronics,450,32,10
+SKU002,USB Keyboard,Electronics,650,18,8
+SKU003,USB-C Cable,Accessories,120,7,10
+SKU004,HDMI Cable,Accessories,180,0,8
+SKU005,Laptop Stand,Accessories,850,14,5
+SKU006,Notebook A5,Stationery,45,80,20
+SKU007,Blue Pen,Stationery,12,150,30
+SKU008,Office Chair,Furniture,4200,9,5
+SKU009,Desk Lamp,Electronics,780,6,8
+SKU010,Webcam,Electronics,1600,12,4
+SKU011,Headphones,Electronics,1250,22,7
+SKU012,Power Bank,Electronics,1100,5,6
+SKU013,Monitor 24 inch,Electronics,7800,11,3
+SKU014,Ethernet Cable,Accessories,90,40,12
+SKU015,Printer Paper,Stationery,280,16,10
+SKU016,Stapler,Stationery,95,25,8
+SKU017,Filing Cabinet,Furniture,6500,4,2
+SKU018,Whiteboard,Furniture,2100,8,3
+SKU019,Laptop Backpack,Accessories,1450,13,5
+SKU020,External SSD,Electronics,5200,3,4
+SKU021,Mouse Pad,Accessories,150,55,15
+SKU022,Desk Organizer,Stationery,320,19,6
+SKU023,Router,Electronics,2400,10,4
+SKU024,Surge Protector,Electronics,550,2,5
+SKU025,Bookshelf,Furniture,3800,6,2
